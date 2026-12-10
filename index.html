@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" /
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <title>Responsive DashBoard</title>
+  </head>
+  <body>
+
+    <canvas id="glow" aria-hidden="true"></canvas>
+
+    <header class="top">
+        <span class="brand">Orbit</span>
+        <span class="crumb" id="crumb">Home</span>
+    </header>
+
+    <main id="viewport">
+        <div id="track">
+
+            <section class="page hero" data-title="Home">
+                <div class="hero-inner">
+                    <p class="muted">Thursday, 10 December</p>
+                    <h1>Everything you run, <br>in one calm place.</h1>
+                    <p class="lead">Sales, traffic and your team at a glance.
+                        Swipe left or right, or use the buttons on the side.
+                    </p>
+
+                    <div class="row">
+                    <button class="btn primary" data-go="1">Open dashboard</button>
+                    <button class="btn" data-go="2">See analytics</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page" data-title="Overview">
+                <h2>Overview</h2>
+                <div class="stats">
+                    <article class="card"><span class="muted">Revenue</span><strong data-count="48200" data-prefix="$">0</strong><small>+12% this week</small></article>
+                    <article class="card"><span class="muted">Orders</span><strong data-count="1284">0</strong><small>+54 today</small></article>
+                    <article class="card"><span class="muted">Visitors</span><strong data-count="9600">0</strong><small>+8% this week</small></article>
+                    <article class="card"><span class="muted">Conversion</span><strong data-count="3.4" data-suffix="%" data-dec="1">0</strong><small>Steady</small></article>
+                </div>
+
+                <article class="card">
+                    <div class="card-head"><h3>Orders this week</h3><button class="btn small" id="shuffle">Refresh</button></div>
+                </article>
+            </section>
+
+            <section class="page" data-title="Analytics">
+                <h2>Analytics</h2>
+                <article class="card">
+                    <h3>Revenue over 12 months</h3>
+                    <svg id="line" viewBox="0 0 600 200" preserveAspectRatio="none" role="img" aria-label="Revenue line chart"></svg>
+                </article>
+                <article class="card">
+                    <h3>Where visitors come from</h3>
+                    <ul class="meters">
+                        <li><span>Search</span><i style="--w:72%"></i><b>72%</b></li>
+                        <li><span>Social</span><i style="--w:48%"></i><b>48%</b></li>
+                        <li><span>Direct</span><i style="--w:35%"></i><b>35%</b></li>
+                        <li><span>Email</span><i style="--w:21%"></i><b>21%</b></li>
+                    </ul>
+                </article>
+            </section>
+
+            <section class="page" data-title="team">
+                <h2>Team</h2>
+                <article class="card">
+                    <h3>Members</h3>
+                    <ul class="people">
+                        <li><em>MR</em><div><strong>Maya Rahman</strong><small>Admin</small></div></li>
+                        <li><em>JK</em><div><strong>Jonas Keller</strong><small>Support</small></div></li>
+                        <li><em>AS</em><div><strong>Ayesha Siddiqui</strong><small>Marketing</small></div></li>
+                        <li><em>LT</em><div><strong>Leo Tran</strong><small>Developer</small></div></li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <h3>Notifications</h3>
+                    <label class="switch"><span>Low stock alerts</span><input type="checkbox" checked><i></i></label>
+                    <label class="switch"><span>New member requests</span><input type="checkbox"><i></i></label>
+                </article>
+            </section>
+        </div>
+    </main>
+
+    <nav class="side" aria-label="Pages">
+        <button class="dot" data-go="0" aria-label="Home"><span>Home</span></button>
+        <button class="dot" data-go="1" aria-label="Overview"><span>Overview</span></button>
+        <button class="dot" data-go="2" aria-label="Analytics"><span>Analytics</span></button>
+        <button class="dot" data-go="3" aria-label="Team"><span>Team</span></button>
+    </nav>
+
+    <footer>
+        <span>© 2026 Orbit Admin</span>
+        <span class="hint">Swipe or use <- -> keys</span>
+    </footer>
+    <script href="script.js"></script>
+  </body>
+</html>
